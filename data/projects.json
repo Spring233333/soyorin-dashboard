@@ -1,0 +1,320 @@
+{
+  "summary": {
+    "total_projects": 15,
+    "total_experiments": 5,
+    "avg_lift": "7.2%",
+    "last_updated": "2026-03-25 17:22:58"
+  },
+  "projects": [
+    {
+      "id": "proj_20260325172258_7237",
+      "category": "experiment",
+      "name": "购物车改版实验",
+      "desc": "优化购物车交互流程，降低用户流失率",
+      "date": "2026-02-09",
+      "tags": ["交互优化", "转化提升", "用户体验"],
+      "status": "ongoing",
+      "metrics": {
+        "lift": {"name": "转化率", "value": "+8.7%", "trend": "up"},
+        "bounce": {"name": "跳出率", "value": "-15.3%", "trend": "up"},
+        "gmv": {"name": "GMV", "value": "+23.5万", "trend": "up"}
+      },
+      "details": {
+        "experiment_period": "8天",
+        "sample_size": "178524",
+        "confidence": "98.1%",
+        "variant_a": "对照组",
+        "variant_b": "实验组",
+        "conclusion": "实验效果显著，建议全量上线"
+      }
+    },
+    {
+      "id": "proj_20260325172258_4318",
+      "category": "analysis",
+      "name": "用户流失预警分析",
+      "desc": "基于机器学习构建用户流失预警模型",
+      "date": "2026-01-29",
+      "tags": ["用户分析", "机器学习", "预警模型"],
+      "status": "completed",
+      "metrics": {
+        "accuracy": {"name": "准确率", "value": "89.2%", "trend": "neutral"},
+        "recall": {"name": "召回率", "value": "82.5%", "trend": "neutral"},
+        "save": {"name": "挽回用户", "value": "2341人", "trend": "neutral"}
+      },
+      "details": {
+        "methodology": "统计分析",
+        "data_range": "217天",
+        "records": "9163973条",
+        "deliverable": "策略上线"
+      }
+    },
+    {
+      "id": "proj_20260325172258_8644",
+      "category": "analysis",
+      "name": "用户流失预警分析",
+      "desc": "基于机器学习构建用户流失预警模型",
+      "date": "2026-01-28",
+      "tags": ["用户分析", "机器学习", "预警模型"],
+      "status": "ongoing",
+      "metrics": {
+        "accuracy": {"name": "准确率", "value": "89.2%", "trend": "neutral"},
+        "recall": {"name": "召回率", "value": "82.5%", "trend": "neutral"},
+        "save": {"name": "挽回用户", "value": "2341人", "trend": "neutral"}
+      },
+      "details": {
+        "methodology": "因果推断",
+        "data_range": "77天",
+        "records": "7061998条",
+        "deliverable": "策略上线"
+      }
+    },
+    {
+      "id": "proj_20260325172258_8224",
+      "category": "dashboard",
+      "name": "经营分析看板",
+      "desc": "多维度经营分析看板，支持业务复盘",
+      "date": "2026-01-16",
+      "tags": ["经营分析", "BI看板", "数据产品"],
+      "status": "completed",
+      "metrics": {
+        "gmv": {"name": "GMV", "value": "1523万", "trend": "neutral"},
+        "order": {"name": "订单量", "value": "8.9万", "trend": "neutral"},
+        "aov": {"name": "客单价", "value": "171元", "trend": "neutral"}
+      },
+      "details": {
+        "data_source": "Hive + MySQL + 实时流",
+        "refresh_rate": "每小时",
+        "users": "214人",
+        "queries": "2898次/日"
+      }
+    },
+    {
+      "id": "proj_20260325172258_6521",
+      "category": "dashboard",
+      "name": "实时数据监控大屏",
+      "desc": "构建实时数据监控体系，支撑业务决策",
+      "date": "2026-01-15",
+      "tags": ["实时监控", "数据大屏", "可视化"],
+      "status": "completed",
+      "metrics": {
+        "users": {"name": "日活用户", "value": "125.6万", "trend": "neutral"},
+        "pv": {"name": "PV/UV", "value": "8.3", "trend": "neutral"},
+        "rt": {"name": "实时在线", "value": "3.2万", "trend": "neutral"}
+      },
+      "details": {
+        "data_source": "Hive + MySQL + 实时流",
+        "refresh_rate": "每小时",
+        "users": "68人",
+        "queries": "4048次/日"
+      }
+    },
+    {
+      "id": "proj_20260325172258_4788",
+      "category": "dashboard",
+      "name": "经营分析看板",
+      "desc": "多维度经营分析看板，支持业务复盘",
+      "date": "2026-01-02",
+      "tags": ["经营分析", "BI看板", "数据产品"],
+      "status": "completed",
+      "metrics": {
+        "gmv": {"name": "GMV", "value": "1523万", "trend": "neutral"},
+        "order": {"name": "订单量", "value": "8.9万", "trend": "neutral"},
+        "aov": {"name": "客单价", "value": "171元", "trend": "neutral"}
+      },
+      "details": {
+        "data_source": "Hive + MySQL + 实时流",
+        "refresh_rate": "每小时",
+        "users": "488人",
+		"queries": "8587次/日"
+      }
+    },
+    {
+      "id": "proj_20260325172258_6112",
+      "category": "experiment",
+      "name": "购物车改版实验",
+      "desc": "优化购物车交互流程，降低用户流失率",
+      "date": "2025-12-22",
+      "tags": ["交互优化", "转化提升", "用户体验"],
+      "status": "completed",
+      "metrics": {
+        "lift": {"name": "转化率", "value": "+8.7%", "trend": "up"},
+        "bounce": {"name": "跳出率", "value": "-15.3%", "trend": "up"},
+        "gmv": {"name": "GMV", "value": "+23.5万", "trend": "up"}
+      },
+      "details": {
+        "experiment_period": "17天",
+        "sample_size": "333070",
+        "confidence": "98.4%",
+        "variant_a": "对照组",
+        "variant_b": "实验组",
+        "conclusion": "实验效果显著，建议全量上线"
+      }
+    },
+    {
+      "id": "proj_20260325172258_2491",
+      "category": "dashboard",
+      "name": "经营分析看板",
+      "desc": "多维度经营分析看板，支持业务复盘",
+      "date": "2025-12-07",
+      "tags": ["经营分析", "BI看板", "数据产品"],
+      "status": "ongoing",
+      "metrics": {
+        "gmv": {"name": "GMV", "value": "1523万", "trend": "neutral"},
+        "order": {"name": "订单量", "value": "8.9万", "trend": "neutral"},
+        "aov": {"name": "客单价", "value": "171元", "trend": "neutral"}
+      },
+      "details": {
+        "data_source": "Hive + MySQL + 实时流",
+        "refresh_rate": "每小时",
+        "users": "328人",
+        "queries": "1798次/日"
+      }
+    },
+    {
+      "id": "proj_20260325172258_9019",
+      "category": "analysis",
+      "name": "用户流失预警分析",
+      "desc": "基于机器学习构建用户流失预警模型",
+      "date": "2025-11-20",
+      "tags": ["用户分析", "机器学习", "预警模型"],
+      "status": "ongoing",
+      "metrics": {
+        "accuracy": {"name": "准确率", "value": "89.2%", "trend": "neutral"},
+        "recall": {"name": "召回率", "value": "82.5%", "trend": "neutral"},
+        "save": {"name": "挽回用户", "value": "2341人", "trend": "neutral"}
+      },
+      "details": {
+        "methodology": "A/B测试",
+        "data_range": "225天",
+        "records": "3594557条",
+        "deliverable": "分析报告"
+      }
+    },
+    {
+      "id": "proj_20260325172258_2060",
+      "category": "dashboard",
+      "name": "经营分析看板",
+      "desc": "多维度经营分析看板，支持业务复盘",
+      "date": "2025-11-02",
+      "tags": ["经营分析", "BI看板", "数据产品"],
+      "status": "completed",
+      "metrics": {
+        "gmv": {"name": "GMV", "value": "1523万", "trend": "neutral"},
+        "order": {"name": "订单量", "value": "8.9万", "trend": "neutral"},
+        "aov": {"name": "客单价", "value": "171元", "trend": "neutral"}
+      },
+      "details": {
+        "data_source": "Hive + MySQL + 实时流",
+        "refresh_rate": "每日",
+        "users": "215人",
+        "queries": "4233次/日"
+      }
+    },
+    {
+      "id": "proj_20260325172258_4177",
+      "category": "experiment",
+      "name": "首页推荐算法优化",
+      "desc": "通过优化推荐算法，提升用户点击率和停留时长",
+      "date": "2025-11-01",
+      "tags": ["推荐系统", "AB实验", "算法优化"],
+      "status": "completed",
+      "metrics": {
+        "lift": {"name": "点击率", "value": "+5.2%", "trend": "up"},
+        "pv": {"name": "日均PV", "value": "+12.3万", "trend": "up"},
+        "cv": {"name": "转化率", "value": "+3.1%", "trend": "up"}
+      },
+      "details": {
+        "experiment_period": "10天",
+        "sample_size": "114183",
+        "confidence": "91.2%",
+        "variant_a": "对照组",
+        "variant_b": "实验组",
+        "conclusion": "效果符合预期，已推全"
+      }
+    },
+    {
+      "id": "proj_20260325172258_5632",
+      "category": "experiment",
+      "name": "购物车改版实验",
+      "desc": "优化购物车交互流程，降低用户流失率",
+      "date": "2025-11-01",
+      "tags": ["交互优化", "转化提升", "用户体验"],
+      "status": "completed",
+      "metrics": {
+        "lift": {"name": "转化率", "value": "+8.7%", "trend": "up"},
+        "bounce": {"name": "跳出率", "value": "-15.3%", "trend": "up"},
+        "gmv": {"name": "GMV", "value": "+23.5万", "trend": "up"}
+      },
+      "details": {
+        "experiment_period": "10天",
+        "sample_size": "330583",
+        "confidence": "93.7%",
+        "variant_a": "对照组",
+        "variant_b": "实验组",
+		"conclusion": "实验效果显著，建议全量上线"
+      }
+    },
+    {
+      "id": "proj_20260325172258_8543",
+      "category": "analysis",
+      "name": "用户流失预警分析",
+      "desc": "基于机器学习构建用户流失预警模型",
+      "date": "2025-10-28",
+      "tags": ["用户分析", "机器学习", "预警模型"],
+      "status": "ongoing",
+      "metrics": {
+        "accuracy": {"name": "准确率", "value": "89.2%", "trend": "neutral"},
+        "recall": {"name": "召回率", "value": "82.5%", "trend": "neutral"},
+        "save": {"name": "挽回用户", "value": "2341人", "trend": "neutral"}
+      },
+      "details": {
+        "methodology": "机器学习",
+        "data_range": "74天",
+        "records": "829398条",
+        "deliverable": "模型部署"
+      }
+    },
+    {
+      "id": "proj_20260325172258_2466",
+      "category": "analysis",
+      "name": "商品推荐策略分析",
+      "desc": "深度分析用户购买行为，优化推荐策略",
+      "date": "2025-10-16",
+      "tags": ["推荐策略", "用户画像", "数据挖掘"],
+      "status": "completed",
+      "metrics": {
+        "cvr": {"name": "CVR提升", "value": "+15.3%", "trend": "up"},
+        "revenue": {"name": "收入增长", "value": "+89万", "trend": "up"},
+        "click": {"name": "点击率", "value": "+8.7%", "trend": "up"}
+      },
+      "details": {
+        "methodology": "A/B测试",
+        "data_range": "177天",
+        "records": "2231349条",
+        "deliverable": "分析报告"
+      }
+    },
+    {
+      "id": "proj_20260325172258_4324",
+      "category": "experiment",
+      "name": "购物车改版实验",
+      "desc": "优化购物车交互流程，降低用户流失率",
+      "date": "2025-10-09",
+      "tags": ["交互优化", "转化提升", "用户体验"],
+      "status": "completed",
+      "metrics": {
+        "lift": {"name": "转化率", "value": "+8.7%", "trend": "up"},
+        "bounce": {"name": "跳出率", "value": "-15.3%", "trend": "up"},
+        "gmv": {"name": "GMV", "value": "+23.5万", "trend": "up"}
+      },
+      "details": {
+        "experiment_period": "8天",
+        "sample_size": "179016",
+        "confidence": "96.8%",
+        "variant_a": "对照组",
+        "variant_b": "实验组",
+        "conclusion": "实验效果显著，建议全量上线"
+      }
+    }
+  ]
+}

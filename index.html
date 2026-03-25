@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ soyorin小看板 | Data Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 背景装饰 -->
+    <div class="bg-decorations">
+        <div class="star star-1"></div>
+        <div class="star star-2"></div>
+        <div class="star star-3"></div>
+        <div class="sparkle sparkle-1"></div>
+        <div class="sparkle sparkle-2"></div>
+        <div class="sparkle sparkle-3"></div>
+    </div>
+
+    <!-- 主容器 -->
+    <div class="container">
+        <!-- 头部区域 -->
+        <header class="header">
+            <div class="header-content">
+                <div class="avatar-container">
+                    <div class="avatar-ring"></div>
+                    <div class="avatar">
+                        <span class="avatar-emoji">🌸</span>
+                    </div>
+                    <div class="level-badge">
+                        <span class="level-text">Lv.5</span>
+                    </div>
+                </div>
+                <div class="header-info">
+                    <h1 class="title">
+                        <span class="title-main"><span class="highlight">soyorin</span> 小看板</span>
+                        <span class="title-sub">数据作品集 · Data Portfolio</span>
+                    </h1>
+                    <div class="stats-bar">
+                        <div class="stat-item">
+                            <span class="stat-icon">📊</span>
+                            <span class="stat-value" id="total-projects">0</span>
+                            <span class="stat-label">项目</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🎯</span>
+                            <span class="stat-value" id="total-experiments">0</span>
+                            <span class="stat-label">实验</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">📈</span>
+                            <span class="stat-value" id="total-lift">0%</span>
+                            <span class="stat-label">平均提升</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 筛选区域 -->
+        <section class="filter-section">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-category="all">
+                    <span class="tab-icon">🌟</span>
+                    <span class="tab-text">全部</span>
+                </button>
+                <button class="filter-tab" data-category="experiment">
+                    <span class="tab-icon">🧪</span>
+                    <span class="tab-text">AB实验</span>
+                </button>
+                <button class="filter-tab" data-category="dashboard">
+                    <span class="tab-icon">📊</span>
+                    <span class="tab-text">数据看板</span>
+                </button>
+                <button class="filter-tab" data-category="analysis">
+                    <span class="tab-icon">🔍</span>
+                    <span class="tab-text">专项分析</span>
+                </button>
+            </div>
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="search-input" placeholder="搜索项目...">
+            </div>
+        </section>
+
+        <!-- 项目列表 -->
+        <main class="projects-grid" id="projects-grid">
+            <!-- 项目卡片将由 JavaScript 动态生成 -->
+        </main>
+
+        <!-- 加载动画 -->
+		<div class="loading-overlay" id="loading">
+            <div class="loading-content">
+                <div class="loading-spinner"></div>
+                <p class="loading-text">加载中...</p>
+            </div>
+        </div>
+
+        <!-- 空状态 -->
+        <div class="empty-state" id="empty-state" style="display: none;">
+            <div class="empty-icon">🎈</div>
+            <h3 class="empty-title">暂无数据</h3>
+            <p class="empty-desc">请先运行数据生成脚本</p>
+            <button class="btn-primary" onclick="generateSampleData()">
+                <span class="btn-icon">✨</span>
+                <span>生成示例数据</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- 项目详情弹窗 -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-content" id="modal-content">
+            <!-- 弹窗内容将由 JavaScript 动态生成 -->
+        </div>
+    </div>
+
+    <!-- Toast 通知 -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="scripts/app.js"></script>
+</body>
+</html>
